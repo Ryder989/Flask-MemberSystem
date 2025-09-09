@@ -5,7 +5,6 @@ load_dotenv()
 # 初始化連線資料
 import pymongo
 client=pymongo.MongoClient(os.getenv("MONGO_URI"))
-#("mongodb+srv://a0981724831:Asd96969@mycluster.qwd6w8h.mongodb.net/")
 db=client.memger_system
 print("資料庫連線成功")
 collection=db.users # 選擇操作 USERS 集合
